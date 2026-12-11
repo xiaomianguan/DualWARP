@@ -1,0 +1,202 @@
+{
+  "@@locale": "en",
+  "settings": "Settings",
+  "theme": "Theme",
+  "themeSystem": "Follow system",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "ipv6": "IPv6",
+  "saveSettingsError": "Could not save your settings.",
+  "connected": "Connected",
+  "connecting": "Connecting",
+  "disconnecting": "Disconnecting",
+  "disconnected": "Disconnected",
+  "connect": "Connect",
+  "disconnect": "Disconnect",
+  "cancelConnection": "Cancel connection",
+  "clashConfiguration": "Clash configuration",
+  "file": "File",
+  "url": "URL",
+  "qrCode": "QR code",
+  "selectRelay": "Select a relay",
+  "warpHttp2Description": "Uses TCP for the WARP connection.",
+  "warpHttp3Description": "Uses QUIC over UDP for the WARP connection.",
+  "masqueEndpoint": "MASQUE endpoint",
+  "wireGuardConfigured": "WireGuard profile configured",
+  "masqueConfigured": "MASQUE profile configured",
+  "register": "Register",
+  "importProfile": "Import profile",
+  "registerCloudflare": "Register with Cloudflare",
+  "registrationNotice": "Registration sends new public keys to Cloudflare to set up {transport} and accepts the 1.1.1.1 terms.",
+  "@registrationNotice": {
+    "placeholders": {
+      "transport": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptRegister": "Accept and register",
+  "cancel": "Cancel",
+  "importClashUrl": "Import Clash URL",
+  "importAction": "Import",
+  "useProfileEndpoint": "Leave this blank to use the profile endpoint.",
+  "ipPortHint": "IP address:port",
+  "save": "Save",
+  "searchRelays": "Search relays",
+  "cancelTest": "Cancel test",
+  "testAllRelays": "Test all relays",
+  "testShownRelays": "Test shown relays",
+  "checkedRelays": "{checked} / {total} checked",
+  "@checkedRelays": {
+    "placeholders": {
+      "checked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "noResponse": "No response",
+  "latency": "{ms} ms",
+  "@latency": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "testing": "Testing…",
+  "scanClashQr": "Scan Clash QR code",
+  "cameraError": "Could not open the camera. Check camera access in Settings.",
+  "qrConfiguration": "QR configuration",
+  "systemActionError": "The system could not complete this action.",
+  "vpnUnavailable": "VPN services are unavailable on this device.",
+  "timeout": "The request timed out.",
+  "requestError": "Could not complete the request.",
+  "relayTestStartError": "Could not start the connectivity test.",
+  "relayTestReadError": "Could not read the connectivity test results.",
+  "relayTestStopError": "Could not stop the connectivity test.",
+  "relayTestUnavailable": "Connectivity testing is unavailable on this device.",
+  "invalidClash": "The file is not valid Clash YAML.",
+  "chooseClash": "Choose a Clash YAML configuration.",
+  "noRelays": "No proxies or proxy groups were found.",
+  "unsupportedYaml": "The Clash relay definitions contain unsupported YAML values.",
+  "clashTooLarge": "Choose a configuration smaller than 8 MB.",
+  "invalidSubscription": "Enter an HTTP or HTTPS Clash subscription URL.",
+  "subscriptionHttpError": "The subscription server returned HTTP {code}.",
+  "@subscriptionHttpError": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "subscriptionUnreachable": "Could not reach the subscription server.",
+  "profileStorageError": "Could not open private profile storage.",
+  "invalidEndpoint": "Enter an IP address and port, such as 162.159.198.1:443.",
+  "warpTooLarge": "Choose a WARP profile smaller than 64 KB.",
+  "oneWarpPeer": "Use a WireGuard profile with one WARP peer.",
+  "chooseWireGuardFile": "Choose a WARP WireGuard .conf file.",
+  "invalidWireGuard": "The WireGuard profile needs an address, endpoint, and valid keys.",
+  "invalidMasque": "Choose a MASQUE JSON profile with tunnel addresses and valid P-256 keys.",
+  "noMasqueProfile": "Cloudflare did not return a MASQUE profile.",
+  "warpRegistrationHttpError": "Cloudflare declined WARP registration (HTTP {code}).",
+  "@warpRegistrationHttpError": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "noWireGuardProfile": "Cloudflare did not return a usable WireGuard profile.",
+  "cloudflareUnreachable": "Could not reach Cloudflare to register WARP.",
+  "selectRelaysToTest": "Select relays to test first.",
+  "disconnectBeforeTesting": "Disconnect the VPN before testing relays.",
+  "selectRelayAndWarp": "Select a Clash relay and configure WARP first.",
+  "vpnInProgress": "A VPN connection is already in progress.",
+  "allowVpn": "Allow VPN access to connect DualWARP.",
+  "vpnStartError": "Could not start the VPN service.",
+  "vpnInterfaceError": "Could not establish the Android VPN interface.",
+  "vpnRevoked": "Android revoked the VPN connection.",
+  "iosSimulatorVpn": "iOS VPN connections require a signed physical device.",
+  "disconnectBeforeChanging": "Disconnect the current tunnel before changing relays.",
+  "vpnSigningError": "The signed app and tunnel extension need the DualWARP App Group.",
+  "warpVerificationError": "Could not verify the WARP exit.",
+  "relayNeedsUdp": "The selected Clash relay does not support UDP.",
+  "remoteRelayRequired": "Select a remote Clash relay for the first hop.",
+  "mihomoProfileError": "Mihomo could not load the Clash or WARP configuration.",
+  "warpNoResponse": "WARP did not respond through this relay. Check UDP support and try again.",
+  "diagnosticError": "Could not complete the request. {details}",
+  "@diagnosticError": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "automatic": "Automatic",
+  "autoDescription": "Tries HTTP/3, HTTP/2, then WireGuard using the profiles you have configured.",
+  "warpMode": "Connection mode",
+  "noClashProfile": "Import a Clash configuration",
+  "clashProfiles": "Configurations",
+  "profileEmpty": "No configurations yet",
+  "noWarpProfile": "Set up a WARP profile",
+  "warpProfileReady": "Profile configured",
+  "warpProfileMissing": "Profile needed",
+  "masqueProfile": "MASQUE profile",
+  "wireGuardProfile": "WireGuard profile",
+  "http2Endpoint": "HTTP/2 endpoint",
+  "http3Endpoint": "HTTP/3 endpoint",
+  "profileEndpoint": "Use profile endpoint",
+  "removeConfig": "Remove configuration",
+  "remove": "Remove",
+  "deleteConfigMessage": "Remove {name} from DualWARP?",
+  "about": "About app",
+  "aboutSummary": "DualWARP combines a Clash relay and a Cloudflare WARP connection in one system VPN.",
+  "trademarkNotice": "Cloudflare and WARP are trademarks of Cloudflare, Inc. DualWARP is an independent project and is not affiliated with or endorsed by Cloudflare.",
+  "mapCredit": "Map data from Natural Earth. Exit locations are approximate.",
+  "mapLookup": "DualWARP looks up the WARP exit IP with IPWhois to place the map marker. If the lookup is unavailable, the map uses the reported country.",
+  "configurationLocked": "Disconnect the VPN to change connection profiles.",
+  "@deleteConfigMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Edit",
+  "done": "Done",
+  "removeNamedProfile": "Remove {name}",
+  "appVersion": "v{version}",
+  "@removeNamedProfile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "sourceCode": "Source code",
+  "sourceCodeError": "Could not open the source code link.",
+  "registerAll": "Register all",
+  "registrationError": "{transport}: {details}",
+  "@registrationError": {
+    "placeholders": {
+      "transport": {
+        "type": "String"
+      },
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "vpnStatusNotification": "VPN status notification"
+}

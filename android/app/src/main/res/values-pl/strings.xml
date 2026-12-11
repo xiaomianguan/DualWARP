@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_connection">Połączenie VPN</string>
+    <string name="vpn_connecting">Łączenie</string>
+    <string name="vpn_connected">Połączono</string>
+    <string name="vpn_disconnect">Rozłącz</string>
+    <string name="vpn_status_notification">Stan VPN</string>
+    <string name="vpn_speed">Prędkość: ↑%1$s/s / ↓%2$s/s</string>
+    <string name="vpn_traffic">Transfer: ↑%1$s / ↓%2$s</string>
+</resources>

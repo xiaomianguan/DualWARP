@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_connection">VPN 連線</string>
+    <string name="vpn_connecting">正在連線</string>
+    <string name="vpn_connected">已連線</string>
+    <string name="vpn_disconnect">中斷連線</string>
+    <string name="vpn_status_notification">VPN 狀態</string>
+    <string name="vpn_speed">速度：↑%1$s/秒 / ↓%2$s/秒</string>
+    <string name="vpn_traffic">流量：↑%1$s / ↓%2$s</string>
+</resources>

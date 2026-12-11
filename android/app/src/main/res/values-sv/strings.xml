@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_connection">VPN-anslutning</string>
+    <string name="vpn_connecting">Ansluter</string>
+    <string name="vpn_connected">Ansluten</string>
+    <string name="vpn_disconnect">Koppla från</string>
+    <string name="vpn_status_notification">VPN-status</string>
+    <string name="vpn_speed">Hastighet: ↑%1$s/s / ↓%2$s/s</string>
+    <string name="vpn_traffic">Trafik: ↑%1$s / ↓%2$s</string>
+</resources>

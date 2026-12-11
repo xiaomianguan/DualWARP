@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <!-- Match the placement of the corresponding artwork on the foreground layer. -->
+    <group android:translateX="172.4928" android:translateY="149.0397">
+        <path android:pathData="M161.082687,204.073272 C185.260001,221.639118 230.650165,288.059578 297.253178,403.334651 C167.038606,375.613377 89.8426633,352.969817 65.6653493,335.40397 C29.3993783,309.0552 21.3598986,258.295923 47.7086689,222.029952 C74.0574392,185.763981 124.816716,177.724501 161.082687,204.073272 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="297.25318"
+                    android:startY="366.45554"
+                    android:endX="70.48176"
+                    android:endY="208.42336"
+                    android:startColor="#00000000"
+                    android:endColor="#CC000000" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M356.858657,133.588449 C332.681343,116.022602 255.4854,93.3790422 125.270828,65.6577686 C191.873841,180.932841 237.264005,247.353301 261.441319,264.919148 C297.70729,291.267918 348.466567,283.228438 374.815337,246.962467 C401.164108,210.696496 393.124628,159.937219 356.858657,133.588449 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="372.83942"
+                    android:startY="218.4291"
+                    android:endX="153.92527"
+                    android:endY="62.3473"
+                    android:startColor="#CC000000"
+                    android:endColor="#00000000" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

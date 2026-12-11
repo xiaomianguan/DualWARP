@@ -1,4 +1,8 @@
+<img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="DualWARP" width="96" height="96">
+
 # DualWARP
+
+[English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Svenska](README.sv.md)
 
 DualWARP uses one mobile VPN interface to send app traffic through Cloudflare WARP. Mihomo sends the WARP connection through the selected Clash relay. Cloudflare reports the exit IP and country after the connection is verified. Relay location influences the exit that Cloudflare assigns.
 
